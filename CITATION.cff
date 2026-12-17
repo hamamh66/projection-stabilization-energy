@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "Please cite this software using its version-specific Zenodo DOI."
+type: software
+title: "Energy stability of one-sided projection stabilization in periodic advection and incompressible shear"
+authors:
+  - family-names: Hamam
+    given-names: H.
+version: "1.0.0"
+date-released: "2026-12-17"
+license: MIT
+doi: "10.5281/zenodo.25315276"
+repository-code: "https://github.com/hamamh66/projection-stabilization-energy"
